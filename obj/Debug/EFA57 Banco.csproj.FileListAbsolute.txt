@@ -1,0 +1,39 @@
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\bin\Debug\EFA57 Banco.exe.config
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\bin\Debug\EFA57 Banco.exe
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\bin\Debug\EFA57 Banco.pdb
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\obj\Debug\EFA57 Banco.csproj.AssemblyReference.cache
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\obj\Debug\EFA57 Banco.csproj.CoreCompileInputs.cache
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\obj\Debug\EFA57 Banco.exe
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\obj\Debug\EFA57 Banco.pdb
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\obj\Debug\EFA57 Banco.exe.config
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\bin\Debug\runtimes\linux-arm64\native\libqpdf.so
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\bin\Debug\runtimes\linux-arm64\native\libQuestPdfSkia.so
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\bin\Debug\runtimes\linux-musl-x64\native\libqpdf.so
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\bin\Debug\runtimes\linux-musl-x64\native\libQuestPdfSkia.so
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\bin\Debug\runtimes\linux-x64\native\libqpdf.so
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\bin\Debug\runtimes\linux-x64\native\libQuestPdfSkia.so
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\bin\Debug\runtimes\osx-arm64\native\libqpdf.dylib
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\bin\Debug\runtimes\osx-arm64\native\libQuestPdfSkia.dylib
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\bin\Debug\runtimes\osx-x64\native\libqpdf.dylib
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\bin\Debug\runtimes\osx-x64\native\libQuestPdfSkia.dylib
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\bin\Debug\runtimes\win-x64\native\libgcc_s_seh-1.dll
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\bin\Debug\runtimes\win-x64\native\libstdc++-6.dll
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\bin\Debug\runtimes\win-x64\native\libwinpthread-1.dll
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\bin\Debug\runtimes\win-x64\native\qpdf.dll
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\bin\Debug\runtimes\win-x64\native\QuestPdfSkia.dll
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\bin\Debug\runtimes\win-x64\native\zlib1.dll
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\bin\Debug\runtimes\win-x86\native\libgcc_s_dw2-1.dll
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\bin\Debug\runtimes\win-x86\native\libstdc++-6.dll
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\bin\Debug\runtimes\win-x86\native\libwinpthread-1.dll
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\bin\Debug\runtimes\win-x86\native\qpdf.dll
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\bin\Debug\runtimes\win-x86\native\QuestPdfSkia.dll
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\bin\Debug\runtimes\win-x86\native\zlib1.dll
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\bin\Debug\QuestPDF.dll
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\bin\Debug\QuestPDF.xml
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\obj\Debug\EFA57 Ba.40D17EAB.Up2Date
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\obj\Debug\EFA57_Banco.FormLogin.resources
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\obj\Debug\EFA57_Banco.Properties.Resources.resources
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\obj\Debug\EFA57 Banco.csproj.GenerateResource.cache
+C:\Users\leand\EFA57 Cinel - Programador\Principios metadológicos de programação\EFA57 Banco\obj\Debug\EFA57_Banco.Forms.FormCriar.resources
